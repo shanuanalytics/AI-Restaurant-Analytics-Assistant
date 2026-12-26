@@ -83,7 +83,7 @@ AI_Restaurant_Analytics_Assistant/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-└── .env
+
 ```
 
 ##  Want to Run It?
