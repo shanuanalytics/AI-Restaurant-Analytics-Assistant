@@ -93,7 +93,7 @@ You can run this project locally too!
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/shanuanalytics
+git clone https://github.com/shanuanalytics/AI-Restaurant-Analytics-Assistant.git
 ```
 
 **2. Install dependencies**
