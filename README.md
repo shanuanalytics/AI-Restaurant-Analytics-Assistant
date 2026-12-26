@@ -104,7 +104,13 @@ pip install -r requirements.txt
 
 **3. Add your Groq API key**
 
-Create a `.env` file in the project root:
+Create a `.env` file in the project root and add:
+
+```env
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+Replace the placeholder with your own Groq API key. Never upload your `.env` file to GitHub.
 
 
 **4. Launch the dashboard**
