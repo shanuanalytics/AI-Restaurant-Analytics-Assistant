@@ -1,6 +1,6 @@
 # 🍽️ AI-Powered Restaurant Analytics Assistant
 
-**Turning restaurant data into insights — with a little help from AI. 🤖**
+**Turning restaurant data into insights — with a little help from AI. **
 
 Ever wondered what makes a restaurant stand out? Is it the food, pricing, customer ratings, or online delivery?
 
@@ -54,7 +54,7 @@ A few snapshots from the project.
 ### 5. AI in Action
 ![AI Assistant Response](screenshots/ai_assistant_response.png)
 
-## 🤖 The AI Part — What Makes It Interesting?
+##  The AI Part — What Makes It Interesting?
 
 I integrated a conversational AI assistant using the Groq API and the `openai/gpt-oss-20b` model.
 
@@ -86,7 +86,7 @@ AI_Restaurant_Analytics_Assistant/
 └── .env
 ```
 
-## ⚡ Want to Run It?
+##  Want to Run It?
 
 You can run this project locally too!
 
